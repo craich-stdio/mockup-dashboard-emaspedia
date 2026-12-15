@@ -159,7 +159,7 @@ export function WebInsightsView({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `insight-website-kencana-mas-${range}.csv`;
+    link.download = `insight-website-emaspedia-${range}.csv`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
