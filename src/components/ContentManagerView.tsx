@@ -386,9 +386,9 @@ export function ContentManagerView({
             <div className="relative aspect-[16/10] w-full overflow-hidden">
               <SafeImage
                 src={heroDraft.heroImage}
-                alt="Pratinjau banner utama Kencana Mas"
+                alt="Pratinjau banner utama Emaspedia"
                 className="w-full h-full object-cover"
-                fallbackLabel="Banner Koleksi Emas Kencana Mas"
+                fallbackLabel="Banner Koleksi Emas Emaspedia"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/15 flex flex-col justify-end p-6 text-white">
                 <h3 className="font-serif text-xl font-medium leading-snug text-balance">
