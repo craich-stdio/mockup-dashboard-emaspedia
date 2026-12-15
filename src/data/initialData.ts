@@ -281,7 +281,7 @@ export const INITIAL_PRICE_HISTORY: PriceHistoryEntry[] = [
 
 export const INITIAL_HERO_CONTENT: HeroContentConfig = {
   announcementEnabled: true,
-  announcementText: 'Harga emas diperbarui harian pukul 09.00 WIB · Gratis cuci perhiasan di seluruh butik Kencana Mas',
+  announcementText: 'Harga emas diperbarui harian pukul 09.00 WIB · Gratis cuci perhiasan di seluruh butik Emaspedia',
   headline: 'Kemurnian Emas Terukur untuk Generasi Mendatang',
   subheadline:
     'Transparansi harga jual dan buyback per karat setiap hari, dilengkapi sertifikat keaslian kadar untuk setiap koleksi perhiasan dan logam mulia.',
