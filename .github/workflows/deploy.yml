@@ -26,6 +26,8 @@ jobs:
         run: bun install --frozen-lockfile
       - name: Build
         run: bunx vite build --base=/mockup-dashboard-emaspedia/
+      - name: Fix root-relative asset paths for project site
+        run: grep -rl '/src/assets/' dist --include='*.js' --include='*.css' --include='*.html' | xargs -r sed -i 's|/src/assets/|/mockup-dashboard-emaspedia/src/assets/|g'
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
