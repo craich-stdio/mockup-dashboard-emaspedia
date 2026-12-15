@@ -129,7 +129,7 @@ export function LiveStorefrontPreview({
           {/* Storefront Top Bar (3-zone contract) */}
           <header className="px-6 py-4 border-b border-zinc-200 flex items-center justify-between gap-6">
             <span className="font-serif text-lg font-semibold tracking-tight text-zinc-900 whitespace-nowrap shrink-0">
-              Kencana Mas
+              Emaspedia
             </span>
 
             {viewport === 'desktop' && (
@@ -176,7 +176,7 @@ export function LiveStorefrontPreview({
           <div className="relative aspect-[16/7] min-h-[260px] w-full overflow-hidden">
             <SafeImage
               src={heroContent.heroImage}
-              alt="Koleksi Emas Kencana Mas"
+              alt="Koleksi Emas Emaspedia"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-black/15 flex flex-col justify-end p-6 sm:p-10 text-white">
@@ -216,7 +216,7 @@ export function LiveStorefrontPreview({
                     Daftar Harga Emas Hari Ini
                   </h3>
                   <p className="text-xs text-zinc-500 mt-1">
-                    Harga jual dan buyback per gram berdasarkan kadar karat resmi Kencana Mas.
+                    Harga jual dan buyback per gram berdasarkan kadar karat resmi Emaspedia.
                   </p>
                 </div>
 
